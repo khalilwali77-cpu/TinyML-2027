@@ -8,7 +8,7 @@ Le programme utilise seulement l'axe x. L'axe x va dans le sens du câble. Quand
 
 ## Question 2 :
 D'après les médianes de mon quality_report.md (tableau ci-dessous) :
-- Glissement : le rms est fort (0,43), et le rythme est d'environ 1,35 Hz. Sur la figure, on voit une vague régulière.
+- Glissement : le rms est fort (0,43), et le rythme est d'environ 1,35 Hz. Sur la figure(Q1), on voit une vague régulière.
 - Tapotement contre immobile : le crest factor vaut 7,5 contre 3, donc il y a des pics. Le rms est aussi plus grand (0,0074 contre 0,0006).
 
 Extrait de quality_report.md :
