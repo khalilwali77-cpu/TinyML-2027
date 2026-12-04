@@ -116,9 +116,4 @@ Le réseau classe bien 50 fenêtres sur 51. La seule erreur : 1 fenêtre impact 
 
 L'entrée est décalée d'environ +1.4. Le réseau reçoit une mauvaise valeur et peut se tromper de geste. Il faut donc le même prétraitement sur l'ordinateur et sur la carte.
 
-## Fichiers rendus
 
-- `metrics.json` : scores de validation croisée et de test
-- `test_predictions.csv` : prédictions du réseau sur s05
-- `figures/` : les figures des caractéristiques, du prétraitement, des courbes et de la matrice
-- `captures/` : les captures du terminal
